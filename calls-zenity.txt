@@ -1,0 +1,1 @@
+--file-selection --save --confirm-overwrite --title=另存为 --filename=/tmp/xitu-ui-31yt7yjh/home/Pictures/文件_20261129_073127_2.png --file-filter=PNG 图片 | *.png
