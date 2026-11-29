@@ -1,0 +1,16 @@
+2026-11-29 07:32:03 [helper] 进图库 /tmp/xitu-ui-zc62nsb0/home/Pictures/系图/2026-11/文件_20261129_073154.png
+2026-11-29 07:32:04 [helper] 进图库 /tmp/xitu-ui-zc62nsb0/home/Pictures/系图/2026-11/文件_20261129_073154_2.png
+2026-11-29 07:32:05 [helper] 进图库 /tmp/xitu-ui-zc62nsb0/home/Pictures/系图/2026-11/文件_20261129_073154_3.png
+2026-11-29 07:32:07 [helper] 进图库 /tmp/xitu-ui-zc62nsb0/home/Pictures/系图/2026-11/截图_20261129_073206.png
+2026-11-29 07:32:18 [helper] 编辑 /tmp/xitu-ui-zc62nsb0/home/Pictures/系图/2026-11/文件_20261129_073154.png（python3）
+2026-11-29 07:32:29 [helper] 另存为 /tmp/xitu-ui-zc62nsb0/saved/另存的.png
+2026-11-29 07:32:33 [helper] 编辑 /tmp/xitu-ui-zc62nsb0/home/Pictures/系图/2026-11/文件_20261129_073154_2.png（python3）
+2026-11-29 07:32:37 [helper] 进图库 /tmp/xitu-ui-zc62nsb0/home/Pictures/系图/2026-11/截图_20261129_073237.png
+2026-11-29 07:32:37 [helper] 截图 500,380 801x481 /tmp/xitu-ui-zc62nsb0/home/Pictures/系图/2026-11/截图_20261129_073237.png
+2026-11-29 07:32:45 [helper] 切换主题 polaroid-blue
+2026-11-29 07:32:47 [helper] 切换主题 red-rope
+2026-11-29 07:32:50 [helper] 切换主题 graphite
+2026-11-29 07:32:52 [helper] 切换主题 linen
+2026-11-29 07:32:54 [helper] 清理过期 0 张
+2026-11-29 07:32:55 [helper] 切换主题 caelestia
+2026-11-29 07:32:57 [helper] 切换主题 polaroid-blue
